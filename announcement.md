@@ -21,7 +21,7 @@ Default "noop" agent is `copilot`.
 For more information about extension agents, see [here](https://docs.github.com/en/copilot/using-github-copilot/using-extensions-to-integrate-external-tools-with-copilot-chat)  
 You can install more agents from [here](https://github.com/marketplace?type=apps&copilot_app=true)
 
-![image](https://github.com/user-attachments/assets/079e0798-8a99-4c22-a1b2-c2afbe56ae51)
+![image](https://github.com/user-attachments/assets/c089fd3e-7967-4d27-80ab-575a38bc61e8)
 
 ## Sticky Prompts
 
