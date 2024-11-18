@@ -1,3 +1,7 @@
+## Improved performance
+
+Embedding processing was reworked and embeddings are now cached when used based on quick hash algorithm. This means that talking about same buffer/file or multiple files should be *a lot* faster.
+
 ## Improved autocompletion
 
 nvim-cmp autocompletion integration was removed in favour of custom simple autocomplete with tailored output specific to the plugin. This autocompletion works for everyone instead of relying on anything specific and can be disabled via `chat_autocomplete` property.
@@ -5,10 +9,6 @@ nvim-cmp autocompletion integration was removed in favour of custom simple autoc
 Completion results are also improved and they now contain also context, model and agent descriptions and with new context there is also manual trigger for inputs (e.g #context:<tab>).
 
 ![image](https://github.com/user-attachments/assets/fe00ff13-43b1-4994-9414-8a2a6c3a0b71)
-
-## Improved performance
-
-Embedding processing was reworked and embeddings are now cached when used based on quick hash algorithm. This means that talking about same buffer/file or multiple files should be *a lot* faster.
 
 ## Improved diffs
 
