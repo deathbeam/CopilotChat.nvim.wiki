@@ -1,11 +1,3 @@
-## Improved autocompletion
-
-nvim-cmp autocompletion integration was removed in favour of custom simple autocomplete with tailored output specific to the plugin. This autocompletion works for everyone instead of relying on anything specific and can be disabled via `chat_autocomplete` property.
-
-Completion results are also improved and they now contain also context, model and agent descriptions and with new context there is also manual trigger for inputs (e.g #context:<tab>).
-
-![image](https://github.com/user-attachments/assets/fe00ff13-43b1-4994-9414-8a2a6c3a0b71)
-
 ## Improved diffs
 
 Diffs now support code excerpts on top of replacing whole selection when using /COPILOT_GENERATE.
@@ -97,6 +89,14 @@ You can define custom contexts very easily:
 ```
 
 ![image](https://github.com/user-attachments/assets/90801bc1-e9f3-482d-b7c6-e42f3d751730)
+
+## Improved autocompletion
+
+nvim-cmp autocompletion integration was removed in favour of custom simple autocomplete with tailored output specific to the plugin. This autocompletion works for everyone instead of relying on anything specific and can be disabled via `chat_autocomplete` property.
+
+Completion results are also improved and they now contain also context, model and agent descriptions and with new context there is also manual trigger for inputs (e.g #context:<tab>).
+
+![image](https://github.com/user-attachments/assets/fe00ff13-43b1-4994-9414-8a2a6c3a0b71)
 
 ## Improved performance
 
