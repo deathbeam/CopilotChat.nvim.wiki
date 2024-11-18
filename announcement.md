@@ -8,7 +8,7 @@ Completion results are also improved and they now contain also context, model an
 
 ![image](https://github.com/user-attachments/assets/06658255-8b72-4186-b968-1439a51c8ad6)
 
-![image](https://github.com/user-attachments/assets/058edd75-b907-44cd-83c8-4c1bb2318910)
+![image](https://github.com/user-attachments/assets/7dba9ba7-c8c5-4426-957c-5ce355131d49)
 
 ## Improved performance
 
