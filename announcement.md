@@ -14,6 +14,12 @@ Completion results are also improved and they now contain also context, model an
 
 Embedding processing was reworked and embeddings are now cached when used based on quick hash algorithm. This means that talking about same buffer/file or multiple files should be *a lot* faster.
 
+## Improved diffs
+
+Diffs now support code excerpts on top of replacing whole selection when using /COPILOT_GENERATE.
+
+![image](https://github.com/user-attachments/assets/875e176d-4eca-4e4c-96d4-5e41a8f1bfcf)
+
 ## Copilot Extension Agents
 
 Agents are used to determine the AI agent used for the chat. You can list available agents with `:CopilotChatAgents` command.  
