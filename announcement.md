@@ -1,15 +1,3 @@
-## Improved diffs
-
-Diffs now support code excerpts on top of replacing whole selection when using /COPILOT_GENERATE.
-
-![image](https://github.com/user-attachments/assets/875e176d-4eca-4e4c-96d4-5e41a8f1bfcf)
-
-## Prompt Model selection
-
-Models can now be selected directly in prompt with `$` prefix.
-
-![image](https://github.com/user-attachments/assets/b24ce13a-c86d-423b-9134-86fc05ffeaf2)
-
 ## Copilot Extension Agents
 
 Agents are used to determine the AI agent used for the chat. You can list available agents with `:CopilotChatAgents` command.  
@@ -89,6 +77,18 @@ You can define custom contexts very easily:
 ```
 
 ![image](https://github.com/user-attachments/assets/90801bc1-e9f3-482d-b7c6-e42f3d751730)
+
+## Prompt Model selection
+
+Models can now be selected directly in prompt with `$` prefix.
+
+![image](https://github.com/user-attachments/assets/b24ce13a-c86d-423b-9134-86fc05ffeaf2)
+
+## Improved diffs
+
+Diffs now support code excerpts on top of replacing whole selection when using /COPILOT_GENERATE.
+
+![image](https://github.com/user-attachments/assets/875e176d-4eca-4e4c-96d4-5e41a8f1bfcf)
 
 ## Improved autocompletion
 
