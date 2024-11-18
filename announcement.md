@@ -42,7 +42,7 @@ List all files in the workspace
 What is 1 + 11
 ```
 
-![image](https://github.com/user-attachments/assets/6cdf69e6-9008-4a17-89e9-f5f38613fb9c)
+![image](https://github.com/user-attachments/assets/dee5adc5-e974-4014-836f-664a92ffc7b8)
 
 ## Reworked Contexts
 
