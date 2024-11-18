@@ -6,10 +6,6 @@ Completion results are also improved and they now contain also context, model an
 
 ![image](https://github.com/user-attachments/assets/fe00ff13-43b1-4994-9414-8a2a6c3a0b71)
 
-![image](https://github.com/user-attachments/assets/06658255-8b72-4186-b968-1439a51c8ad6)
-
-![image](https://github.com/user-attachments/assets/7dba9ba7-c8c5-4426-957c-5ce355131d49)
-
 ## Improved performance
 
 Embedding processing was reworked and embeddings are now cached when used based on quick hash algorithm. This means that talking about same buffer/file or multiple files should be *a lot* faster.
@@ -99,5 +95,3 @@ You can define custom contexts very easily:
 ```
 
 ![image](https://github.com/user-attachments/assets/90801bc1-e9f3-482d-b7c6-e42f3d751730)
-
-![image](https://github.com/user-attachments/assets/208c8180-dee6-411b-842e-36973b2d5ac1)
