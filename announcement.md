@@ -8,6 +8,8 @@ Completion results are also improved and they now contain also context, model an
 
 ![image](https://github.com/user-attachments/assets/06658255-8b72-4186-b968-1439a51c8ad6)
 
+![image](https://github.com/user-attachments/assets/058edd75-b907-44cd-83c8-4c1bb2318910)
+
 ## Improved performance
 
 Embedding processing was reworked and embeddings are now cached when used based on quick hash algorithm. This means that talking about same buffer/file or multiple files should be *a lot* faster.
